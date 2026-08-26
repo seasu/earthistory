@@ -1,9 +1,6 @@
 name: Data Refresh (Wikidata Bulk Ingest)
 
 on:
-  # Run every Sunday at 02:00 UTC
-  schedule:
-    - cron: "0 2 * * 0"
   # Allow manual trigger with options
   workflow_dispatch:
     inputs:
